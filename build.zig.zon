@@ -1,0 +1,12 @@
+.{
+    .name = .zig_lua,
+    .version = "0.0.0",
+    .fingerprint = 0x6bc35419b06442d6, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.0-dev.471+369177f0b",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
